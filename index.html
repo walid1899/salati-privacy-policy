@@ -82,26 +82,34 @@
   <main>
     <section class="card">
       <h1>Privacy Policy for Salati</h1>
-      <p class="meta">Last updated: May 13, 2026</p>
+      <p class="meta">Last updated: November 15, 2026</p>
 
       <p>Salati respects your privacy.</p>
 
       <h2>Data We Use</h2>
       <ul>
-        <li>Location: used to calculate prayer times and Qibla direction as part of the app's core functionality.</li>
+        <li>Location: used to calculate prayer times and Qibla direction as part of the app's core functionality, and to find mosques near you when you use the mosque finder.</li>
         <li>App settings and prayer logs: stored locally on your device so the app can remember your preferences and progress.</li>
       </ul>
 
       <h2>Data Sent Off-Device</h2>
       <ul>
         <li><strong>Crash reports:</strong> When the app crashes or encounters an error, a diagnostic report may be sent to our error-tracking service (Sentry). This report includes: device model, OS version, app version, your prayer calculation settings (method, school), city/country, approximate location coordinates, recent prayer calculation logs, and the crash log. No advertising identifiers or account credentials are included.</li>
-        <li><strong>Contact form:</strong> If you use the in-app contact form, your name, email address, and message are sent to Sentry for processing. This is solely to enable us to respond to your inquiry.</li>
-        <li><strong>Optional online features:</strong> Quran audio streaming, mosque finder, and community features require network requests to function. Only the data necessary for the specific feature is transmitted.</li>
+        <li><strong>Contact form:</strong> If you use the in-app contact form, your name, email address, and message are sent to Sentry for processing, together with app diagnostics (your calculation settings, city/country, approximate location rounded to about 1 km, and today's prayer times) so we can reproduce the problem you report. The "Send diagnostic report" button sends the same diagnostics. This is solely to enable us to respond to your inquiry and fix issues.</li>
+        <li><strong>Mosque finder:</strong> When you search for nearby mosques, your current location (latitude and longitude) is sent to public OpenStreetMap Overpass servers (overpass-api.de, or the mirrors overpass.kumi.systems and overpass.private.coffee when it is unavailable) to find mosques around you, and to Salati's server (api.salati.app) to show which of them have community iqama times. Your location is sent only when you use the mosque finder, and only to answer that search.</li>
+        <li><strong>City search:</strong> If a place you type (in city search or the mosque finder) is not in the app's built-in list, the text you typed is sent to OpenStreetMap Nominatim to find it.</li>
+        <li><strong>Maps:</strong> The Qibla map and the mosque map load map images from OpenStreetMap tile servers, which can see the area shown on the map.</li>
+        <li><strong>Hijri date:</strong> The app checks today's Hijri date with AlAdhan (api.aladhan.com) or, in Morocco, the Ministry of Habous and Islamic Affairs website. Only the date and calendar type are sent, never your location.</li>
+        <li><strong>Optional online features:</strong> Quran audio streaming, translation and tafsir downloads, and community features require network requests to function. Only the data necessary for the specific feature is transmitted.</li>
       </ul>
 
       <h2>Third-Party Services</h2>
       <ul>
         <li><strong>Sentry (Functional Software Inc.):</strong> Used for crash reporting and contact form delivery. Sentry's privacy policy: <a href="https://sentry.io/privacy/" target="_blank" rel="noopener">sentry.io/privacy</a>.</li>
+        <li><strong>OpenStreetMap Overpass servers</strong> (overpass-api.de, overpass.kumi.systems, overpass.private.coffee): public map-data servers used by the mosque finder.</li>
+        <li><strong>OpenStreetMap Foundation</strong> (Nominatim and map tiles): used for city search and maps. Privacy policy: <a href="https://osmfoundation.org/wiki/Privacy_Policy" target="_blank" rel="noopener">osmfoundation.org/wiki/Privacy_Policy</a>.</li>
+        <li><strong>AlAdhan</strong> (api.aladhan.com): used to check the Hijri date.</li>
+        <li><strong>Quran content</strong> (api.alquran.cloud, cdn.islamic.network, cdn.jsdelivr.net): provide Quran translations, recitation audio and tafsir.</li>
       </ul>
 
       <h2>Data We Do Not Sell or Share</h2>
@@ -119,9 +127,9 @@
 
       <h2>Permissions</h2>
       <ul>
-        <li>Location: used for prayer time calculation and Qibla direction.</li>
+        <li>Location: used for prayer time calculation, Qibla direction and finding nearby mosques.</li>
         <li>Notifications: used for adhan and prayer reminders.</li>
-        <li>Internet: used for crash reporting, contact form, and optional online features such as Quran audio, mosque finder, and community features.</li>
+        <li>Internet: used for crash reporting, contact form, and optional online features such as Quran audio, mosque finder, city search, maps, the Hijri date and community features.</li>
       </ul>
 
       <h2>Children</h2>
